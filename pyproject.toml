@@ -1,0 +1,41 @@
+[project]
+name = "technical-interview-prep-python"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "carloronconi", email = "carlo.ronconi@mail.polimi.it"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest (>=8.4.2,<9.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=25.9.0,<26.0.0)",
+    "isort (>=6.1.0,<7.0.0)",
+    "mypy (>=1.18.2,<2.0.0)",
+    "flake8 (>=7.3.0,<8.0.0)",
+    "ipython (>=9.6.0,<10.0.0)"
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+
+[tool.mypy]
+python_version = 3.12
+ignore_missing_imports = true
+strict = true
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]

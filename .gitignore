@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Poetry virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
